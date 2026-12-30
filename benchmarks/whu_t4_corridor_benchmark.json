@@ -1,0 +1,9 @@
+{
+  "gpu": "Tesla T4",
+  "corridor": "WHU-Railway3D rural section002",
+  "num_voxels_5cm": 616772,
+  "corridor_length_m": 88.35,
+  "latency_1x_sec": 3.456,
+  "peak_vram_mb": 584.0,
+  "coverage_ratio": 1.0
+}

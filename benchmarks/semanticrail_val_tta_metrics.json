@@ -1,0 +1,117 @@
+{
+  "num_classes": 12,
+  "overall_accuracy": 0.9913729701887233,
+  "miou_gt_present": 0.8324661819093063,
+  "mean_recall_gt_present": 0.9305840151670736,
+  "evaluated_points": 3013088,
+  "per_class": [
+    {
+      "id": 0,
+      "name": "Unclassified",
+      "iou": 0.9937059034489998,
+      "f1": 0.9968430165451626,
+      "recall": 0.9947639871315063,
+      "precision": 0.9989307543879519,
+      "support": 2855035
+    },
+    {
+      "id": 1,
+      "name": "Rail",
+      "iou": 0.9053792018658386,
+      "f1": 0.9503401747843662,
+      "recall": 0.9604286536248562,
+      "precision": 0.9404614344470111,
+      "support": 69520
+    },
+    {
+      "id": 2,
+      "name": "Catenary",
+      "iou": 0.7738488222458457,
+      "f1": 0.8725082008579359,
+      "recall": 0.9321965356878075,
+      "precision": 0.8200035572419517,
+      "support": 14837
+    },
+    {
+      "id": 3,
+      "name": "Contact wire",
+      "iou": 0.8636063522952357,
+      "f1": 0.9268119860523224,
+      "recall": 0.9958725706271289,
+      "precision": 0.8667085164260305,
+      "support": 24955
+    },
+    {
+      "id": 4,
+      "name": "Droppers",
+      "iou": 0.783419689119171,
+      "f1": 0.8785589773387565,
+      "recall": 0.9368029739776952,
+      "precision": 0.8271334792122538,
+      "support": 2421
+    },
+    {
+      "id": 5,
+      "name": "Other wires",
+      "iou": 0.6105807877813505,
+      "f1": 0.7582119349907976,
+      "recall": 0.6694392420403217,
+      "precision": 0.8741278860677552,
+      "support": 18154
+    },
+    {
+      "id": 6,
+      "name": "Masts",
+      "iou": 0.8197236779418771,
+      "f1": 0.9009320347680385,
+      "recall": 0.961909731280981,
+      "precision": 0.847224501854709,
+      "support": 26831
+    },
+    {
+      "id": 7,
+      "name": "Signs",
+      "iou": null,
+      "f1": null,
+      "recall": null,
+      "precision": null,
+      "support": 0
+    },
+    {
+      "id": 8,
+      "name": "Traffic lights",
+      "iou": 0.0,
+      "f1": 0.0,
+      "recall": null,
+      "precision": 0.0,
+      "support": 0
+    },
+    {
+      "id": 9,
+      "name": "Marks",
+      "iou": 0.9094650205761317,
+      "f1": 0.9525862068965517,
+      "recall": 0.9932584269662922,
+      "precision": 0.9151138716356108,
+      "support": 1335
+    },
+    {
+      "id": 10,
+      "name": "Signs in masts",
+      "iou": null,
+      "f1": null,
+      "recall": null,
+      "precision": null,
+      "support": 0
+    },
+    {
+      "id": 11,
+      "name": "Lights",
+      "iou": null,
+      "f1": null,
+      "recall": null,
+      "precision": null,
+      "support": 0
+    }
+  ]
+}
